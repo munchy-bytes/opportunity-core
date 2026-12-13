@@ -16,7 +16,6 @@ from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
-from urllib.robotparser import RobotFileParser
 
 from jsonschema import Draft202012Validator, FormatChecker
 from validate import ROOT, SC, dt
@@ -67,7 +66,10 @@ def endpoint(url):
         pass
     else:
         raise ValueError("IP literal not permitted")
-    return host, (p.path or "/") + ("?" + p.query if p.query else "")
+    target = (p.path or "/") + ("?" + p.query if p.query else "")
+    if "%" in p.path or "\\" in target or not target.isascii():
+        raise ValueError("encoded or non-ASCII paths require manual adapter review")
+    return host, target
 
 
 def signature(s):
@@ -221,8 +223,11 @@ class HTTPSFetcher:
         self.interval = 1 / min(rate, 1)
         self.last = {}
         self.robots = {}
+        self.throttled_hosts = set()
 
     def request(self, host, path, headers=None, limit=MAX_BODY):
+        if host in self.throttled_hosts:
+            raise MonitorError("host_throttled")
         if self.remaining <= 0 or time.monotonic() >= self.deadline:
             raise MonitorError("run_budget")
         delay = self.interval - (time.monotonic() - self.last.get(host, -1e9))
@@ -239,6 +244,8 @@ class HTTPSFetcher:
             conn.request("GET", path, headers={"User-Agent": AGENT, "Accept-Encoding": "identity", **(headers or {})})
             response = conn.getresponse()
             headers = {k.lower(): v for k, v in response.getheaders()}
+            if response.status == 429 or (response.status == 503 and headers.get("retry-after")):
+                self.throttled_hosts.add(host)
             if response.status == 200:
                 if headers.get("content-encoding", "identity").lower() != "identity":
                     raise MonitorError("unsupported_encoding", hold=True)
@@ -259,24 +266,34 @@ class HTTPSFetcher:
                 self.robots[host] = None
             elif code == 200:
                 lines = body.decode("utf-8-sig", errors="strict").splitlines()
-                # stdlib robotparser is not a full RFC 9309 implementation.
-                # Require manual adapter review for complex rule syntax.
-                rules = [line.split("#", 1)[0].strip() for line in lines]
-                groups = [line for line in rules if line.lower().startswith("user-agent:")]
-                if (len(groups) > 1 or any(
-                        ("*" in line or "$" in line or "%" in line)
-                        for line in rules if line.lower().startswith(("allow:", "disallow:")))):
+                # Conservative subset: one agent group, plain ASCII prefix rules.
+                directives = []
+                for line in lines:
+                    line = line.split("#", 1)[0].strip()
+                    if not line:
+                        continue
+                    key, sep, value = line.partition(":")
+                    if not sep or key.strip().lower() not in {"user-agent", "allow", "disallow", "sitemap"}:
+                        raise MonitorError("complex_robots_review", hold=True)
+                    directives.append((key.strip().lower(), value.strip()))
+                groups = [v for k, v in directives if k == "user-agent"]
+                access = [(k, v) for k, v in directives if k in {"allow", "disallow"} and v]
+                if (len(groups) > 1 or (access and len(groups) != 1)
+                        or any(not v.startswith("/") or not v.isascii()
+                               or any(c in v for c in ("*", "$", "%", "\\"))
+                               for _, v in access)):
                     raise MonitorError("complex_robots_review", hold=True)
-                if any(line.lower().startswith(("crawl-delay:", "request-rate:")) for line in rules):
-                    raise MonitorError("robots_rate_review", hold=True)
-                parser = RobotFileParser()
-                parser.parse(lines)
-                self.robots[host] = parser
+                # Apply even an unrelated single group conservatively. Longest
+                # prefix wins; deny on equal length for this stricter pilot.
+                self.robots[host] = access
             else:
                 raise MonitorError("robots_unavailable", hold=True)
-        robots = self.robots[host]
-        if robots is not None and not robots.can_fetch(AGENT, source["url"]):
-            raise MonitorError("robots_disallowed", hold=True)
+        rules = self.robots[host] or []
+        matches = [(len(v), k) for k, v in rules if path.startswith(v)]
+        if matches:
+            longest = max(n for n, _ in matches)
+            if any(k == "disallow" and n == longest for n, k in matches):
+                raise MonitorError("robots_disallowed", hold=True)
         return self.request(host, path, headers)
 
 
@@ -323,8 +340,8 @@ def monitor_one(s, prior, now, fetch, max_attempts=3):
                 retry = retry_time(response_headers.get("retry-after"), now)
         result["http_status"] = code
     except MonitorError as exc:
-        if exc.reason == "run_budget":
-            return prior, "run_budget"
+        if exc.reason in {"run_budget", "host_throttled"}:
+            return prior, exc.reason
         status, hold = exc.reason, exc.hold
         result["http_status"] = None
     except (OSError, http.client.HTTPException, UnicodeError, ValueError):
@@ -357,6 +374,10 @@ def run_monitor(sources, state, policy, now, fetch, catalog=None, live=False, li
         result, status = monitor_one(s, prior, now, fetch, policy["max_attempts"])
         if status == "run_budget":
             break
+        if status == "host_throttled":
+            events.append({"source_id": s["id"], "status": status, "observed_at": stamp(now),
+                           "requires_reverification": False, "hold": False})
+            continue
         remaining -= 1
         out[s["id"]] = result
         events.append({"source_id": s["id"], "status": status, "observed_at": stamp(now),

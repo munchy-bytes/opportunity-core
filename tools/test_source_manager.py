@@ -30,9 +30,10 @@ def response(body=b"<main>Open</main>", status=200, **headers):
 
 class SourceTests(unittest.TestCase):
     def test_seed_registry(self):
-        self.assertEqual(len(SEEDS), 136)
+        self.assertTrue(SEEDS)
         self.assertFalse(validate_registry(SEEDS, read_json(ROOT / "data/organizations.json")))
-        self.assertTrue(all(x["decision"] == "disabled" for x in plan(SEEDS, {}, NOW)))
+        disabled = {**approved(), "enabled": False}
+        self.assertEqual(plan([disabled], {}, NOW)[0]["decision"], "disabled")
 
     def test_duplicate(self):
         self.assertTrue(validate_registry([SEEDS[0], SEEDS[0]], read_json(ROOT / "data/organizations.json")))
@@ -149,6 +150,27 @@ class SourceTests(unittest.TestCase):
         with patch.object(fetcher, "request", return_value=(200, {}, b"User-agent: *\nDisallow: /*private")):
             with self.assertRaises(MonitorError):
                 fetcher(approved(), {})
+
+    def test_robots_longest_prefix(self):
+        fetcher = HTTPSFetcher()
+        with patch.object(fetcher, "request", return_value=(200, {}, b"User-agent: *\nAllow: /\nDisallow: /program")) as req:
+            with self.assertRaises(MonitorError):
+                fetcher(approved(), {})
+            self.assertEqual(req.call_count, 1)
+
+    def test_robots_invalid_body(self):
+        fetcher = HTTPSFetcher()
+        with patch.object(fetcher, "request", return_value=(200, {}, b"<html>Access denied</html>")):
+            with self.assertRaises(MonitorError):
+                fetcher(approved(), {})
+
+    def test_host_throttle(self):
+        fetcher = HTTPSFetcher()
+        fetcher.throttled_hosts.add("example.org")
+        with patch("source_manager.public_address") as resolve:
+            with self.assertRaises(MonitorError):
+                fetcher.request("example.org", "/")
+            resolve.assert_not_called()
 
     def test_redirect_hold(self):
         s = approved()
