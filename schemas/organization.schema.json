@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/open-opportunities/v0.1/organization.schema.json",
+  "title": "Organization",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]+$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "kind": {
+      "enum": [
+        "university",
+        "publisher",
+        "issuer",
+        "foundation",
+        "government",
+        "ngo",
+        "training_provider",
+        "research_institution",
+        "platform",
+        "community",
+        "other"
+      ]
+    },
+    "country": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "website": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "aliases",
+    "kind",
+    "country",
+    "website"
+  ],
+  "additionalProperties": false
+}

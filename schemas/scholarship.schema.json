@@ -1,0 +1,182 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/open-opportunities/v0.1/scholarship.schema.json",
+  "title": "Scholarship",
+  "type": "object",
+  "properties": {
+    "subtype": {
+      "enum": [
+        "degree",
+        "tuition_aid",
+        "vocational",
+        "professional_training",
+        "bootcamp",
+        "online_course",
+        "learning_track",
+        "nanodegree",
+        "exchange"
+      ]
+    },
+    "lebanon_access": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "funding_type": {
+      "enum": [
+        "full_tuition",
+        "full_funding",
+        "partial",
+        "fee_waiver",
+        "sponsored_training",
+        "unknown"
+      ]
+    },
+    "tuition_percent": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "stipend": {
+      "type": "object",
+      "properties": {
+        "min": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "max": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "currency": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Z]{3}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unit": {
+          "enum": [
+            "article",
+            "word",
+            "hour",
+            "project",
+            "month",
+            "year",
+            "exam",
+            "total",
+            "unknown"
+          ]
+        },
+        "basis": {
+          "enum": [
+            "gross",
+            "net",
+            "not_applicable",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "min",
+        "max",
+        "currency",
+        "unit",
+        "basis"
+      ],
+      "additionalProperties": false
+    },
+    "covered_costs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "remaining_costs": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "renewal_terms": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "selection_criteria": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "subtype",
+    "lebanon_access",
+    "funding_type",
+    "tuition_percent",
+    "stipend",
+    "covered_costs",
+    "remaining_costs",
+    "renewal_terms",
+    "selection_criteria",
+    "documents"
+  ],
+  "additionalProperties": false
+}

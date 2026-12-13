@@ -1,0 +1,26 @@
+{
+  "version": "0.1.0",
+  "automation_enabled": false,
+  "timezone": "Asia/Beirut",
+  "human_review_required": true,
+  "freshness_days": {
+    "time_limited": 7,
+    "evergreen": 30,
+    "deadline_within_7_days": 1
+  },
+  "max_fetches_per_catalog_run": 200,
+  "max_extractions_per_catalog_run": 30,
+  "max_searches_per_catalog_run": 20,
+  "max_attempts": 3,
+  "max_runtime_minutes": 15,
+  "max_requests_per_host_per_second": 1,
+  "mass_change_threshold_fraction": 0.1,
+  "mass_change_threshold_count": 20,
+  "schedule_proposed_local": {
+    "deadlines_daily": "08:30",
+    "certification_daily": "09:00",
+    "scholarship_daily": "09:30",
+    "phd_daily": "10:00",
+    "writing_monday_thursday": "10:30"
+  }
+}

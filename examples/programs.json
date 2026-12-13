@@ -1,0 +1,34 @@
+[
+  {
+    "id": "prog-example-certification",
+    "organization_id": "org-example",
+    "type": "certification",
+    "title": "Fictional certification",
+    "canonical_url": "https://example.org/",
+    "external_id": null
+  },
+  {
+    "id": "prog-example-writing",
+    "organization_id": "org-example",
+    "type": "writing",
+    "title": "Fictional writing",
+    "canonical_url": "https://example.org/",
+    "external_id": null
+  },
+  {
+    "id": "prog-example-scholarship",
+    "organization_id": "org-example",
+    "type": "scholarship",
+    "title": "Fictional scholarship",
+    "canonical_url": "https://example.org/",
+    "external_id": null
+  },
+  {
+    "id": "prog-example-phd",
+    "organization_id": "org-example",
+    "type": "phd",
+    "title": "Fictional phd",
+    "canonical_url": "https://example.org/",
+    "external_id": null
+  }
+]

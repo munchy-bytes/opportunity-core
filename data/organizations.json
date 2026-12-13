@@ -1,0 +1,1066 @@
+[
+  {
+    "id": "org-communitywriterprograms-upstream",
+    "name": "CommunityWriterPrograms upstream",
+    "aliases": [],
+    "kind": "community",
+    "country": null,
+    "website": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md"
+  },
+  {
+    "id": "org-airbyte",
+    "name": "Airbyte",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://airbyte.com/community/write-for-the-community"
+  },
+  {
+    "id": "org-amezmo",
+    "name": "Amezmo",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://www.amezmo.com/write-for-amemzo"
+  },
+  {
+    "id": "org-appsignal",
+    "name": "AppSignal",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://blog.appsignal.com/write-for-us"
+  },
+  {
+    "id": "org-bugfender",
+    "name": "Bugfender",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://bugfender.com/blog/write-for-us/"
+  },
+  {
+    "id": "org-civo",
+    "name": "Civo",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://www.civo.com/write-for-us"
+  },
+  {
+    "id": "org-code-tuts",
+    "name": "Code Tuts+",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://code.tutsplus.com/call-for-authors-write-for-tuts--cms-22034a"
+  },
+  {
+    "id": "org-codiga",
+    "name": "Codiga",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://www.codiga.io/write-for-us/"
+  },
+  {
+    "id": "org-codingsight",
+    "name": "CodingSight",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://codingsight.com"
+  },
+  {
+    "id": "org-corellium",
+    "name": "Corellium",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://www.corellium.com/contributor-program"
+  },
+  {
+    "id": "org-draft-dev",
+    "name": "Draft.dev",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://draft.dev/write"
+  },
+  {
+    "id": "org-egghead",
+    "name": "Egghead",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://egghead.io/write-for-egghead"
+  },
+  {
+    "id": "org-every-developer-content-agency",
+    "name": "Every Developer Content Agency",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://everydeveloper.com/join/"
+  },
+  {
+    "id": "org-hygraph",
+    "name": "Hygraph",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://hygraph.com/write-for-hygraph"
+  },
+  {
+    "id": "org-in-plain-english",
+    "name": "In Plain English",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://plainenglish.io/writing/how-to-write-for-in-plain-english"
+  },
+  {
+    "id": "org-iod-content-agency",
+    "name": "IOD Content Agency",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://iamondemand.com/iod-talent-network/"
+  },
+  {
+    "id": "org-kestra",
+    "name": "Kestra",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://kestra.io/write-for-us"
+  },
+  {
+    "id": "org-loginradius",
+    "name": "LoginRadius",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://www.loginradius.com/blog/guest-blog"
+  },
+  {
+    "id": "org-magic",
+    "name": "Magic",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://form.typeform.com/to/Wgzsocor"
+  },
+  {
+    "id": "org-magicpod",
+    "name": "MagicPod",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://frost-act-be2.notion.site/MagicPod-Writers-Program-ea85c41d617943559a351f85c3add632"
+  },
+  {
+    "id": "org-make-use-of",
+    "name": "Make Use Of",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://www.makeuseof.com/contributor/"
+  },
+  {
+    "id": "org-mcp-agent",
+    "name": "mcp-agent",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://forms.gle/MALE8ju94QWmYWVdA"
+  },
+  {
+    "id": "org-mem0",
+    "name": "Mem0",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://mem0ai.notion.site/2edf22c70c9080f7b366d6481e2a8869?pvs=105"
+  },
+  {
+    "id": "org-mssqltips",
+    "name": "MSSQLTips",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://www.mssqltips.com/contribute/"
+  },
+  {
+    "id": "org-nanonet",
+    "name": "Nanonet",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://nanonets.com/blog/write-for-us/"
+  },
+  {
+    "id": "org-neverinstall",
+    "name": "Neverinstall",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://blog.neverinstall.com/neverinstall-technical-writer-program/"
+  },
+  {
+    "id": "org-php-architect",
+    "name": "PHP Architect",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://www.phparch.com/editorial/write-for-us/"
+  },
+  {
+    "id": "org-quicknode",
+    "name": "QuickNode",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://quicknode.notion.site/quicknode/QuickNode-Authorship-Program-d808a87ee50b48c9a16ed19b13e09115"
+  },
+  {
+    "id": "org-saturncloud",
+    "name": "SaturnCloud",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://saturncloud.io/write-for-us/"
+  },
+  {
+    "id": "org-signoz",
+    "name": "SigNoz",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://signoz.io/technical-writer-program/"
+  },
+  {
+    "id": "org-simple-talk",
+    "name": "Simple Talk",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://www.red-gate.com/simple-talk/write-for-us/"
+  },
+  {
+    "id": "org-sitepoint",
+    "name": "SitePoint",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://form.typeform.com/to/DMmYfn"
+  },
+  {
+    "id": "org-smashing-magazine",
+    "name": "Smashing Magazine",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://www.smashingmagazine.com/write-for-us/"
+  },
+  {
+    "id": "org-software-engineering-daily",
+    "name": "Software Engineering Daily",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://softwareengineeringdaily.com/write/"
+  },
+  {
+    "id": "org-software-testing-help",
+    "name": "Software Testing Help",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://www.softwaretestinghelp.com/become-an-author/"
+  },
+  {
+    "id": "org-sqlshack",
+    "name": "SQLShack",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://www.sqlshack.com/about-us/"
+  },
+  {
+    "id": "org-testsigma",
+    "name": "TestSigma",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://testsigma.com/testsigma-writers-program"
+  },
+  {
+    "id": "org-tutorialspoint",
+    "name": "Tutorialspoint",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://www.tutorialspoint.com/about/tutorials_writing.htm"
+  },
+  {
+    "id": "org-vultr",
+    "name": "Vultr",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://docs.vultr.com/platform/vultr-creator-program"
+  },
+  {
+    "id": "org-webwash",
+    "name": "WebWash",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://www.webwash.net/write-for-us/"
+  },
+  {
+    "id": "org-solace",
+    "name": "Solace",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://solace.com/scholars/"
+  },
+  {
+    "id": "org-stack-overflow",
+    "name": "Stack Overflow",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://stackoverflow.blog/2020/01/27/blog-contributor-guidelines/?cb=1"
+  },
+  {
+    "id": "org-testmu-ai",
+    "name": "TestMu AI",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://www.testmuai.com/lambdatest-write-for-us/"
+  },
+  {
+    "id": "org-twilio",
+    "name": "Twilio",
+    "aliases": [],
+    "kind": "publisher",
+    "country": null,
+    "website": "https://www.twilio.com/en-us/voices"
+  },
+  {
+    "id": "org-american-university-of-beirut",
+    "name": "American University of Beirut",
+    "aliases": [],
+    "kind": "university",
+    "country": "LB",
+    "website": "https://www.aub.edu.lb/advancement/Pages/Current-Scholarships.aspx"
+  },
+  {
+    "id": "org-lebanese-american-university",
+    "name": "Lebanese American University",
+    "aliases": [],
+    "kind": "university",
+    "country": "LB",
+    "website": "https://www.lau.edu.lb/apply/financial-aid/index.php"
+  },
+  {
+    "id": "org-saint-joseph-university",
+    "name": "Saint Joseph University",
+    "aliases": [],
+    "kind": "university",
+    "country": "LB",
+    "website": "https://www.usj.edu.lb/etudiants/bourse.php"
+  },
+  {
+    "id": "org-lebanese-university",
+    "name": "Lebanese University",
+    "aliases": [],
+    "kind": "university",
+    "country": "LB",
+    "website": "https://www.ul.edu.lb/"
+  },
+  {
+    "id": "org-beirut-arab-university",
+    "name": "Beirut Arab University",
+    "aliases": [],
+    "kind": "university",
+    "country": "LB",
+    "website": "https://www.bau.edu.lb/"
+  },
+  {
+    "id": "org-usek",
+    "name": "USEK",
+    "aliases": [],
+    "kind": "university",
+    "country": "LB",
+    "website": "https://www.usek.edu.lb/"
+  },
+  {
+    "id": "org-notre-dame-university-louaize",
+    "name": "Notre Dame University Louaize",
+    "aliases": [],
+    "kind": "university",
+    "country": "LB",
+    "website": "https://www.ndu.edu.lb/"
+  },
+  {
+    "id": "org-lebanese-international-university",
+    "name": "Lebanese International University",
+    "aliases": [],
+    "kind": "university",
+    "country": "LB",
+    "website": "https://liu.edu.lb/"
+  },
+  {
+    "id": "org-university-of-balamand",
+    "name": "University of Balamand",
+    "aliases": [],
+    "kind": "university",
+    "country": "LB",
+    "website": "https://www.balamand.edu.lb/"
+  },
+  {
+    "id": "org-american-university-of-science-and-technology",
+    "name": "American University of Science and Technology",
+    "aliases": [],
+    "kind": "university",
+    "country": "LB",
+    "website": "https://www.aust.edu.lb/"
+  },
+  {
+    "id": "org-haigazian-university",
+    "name": "Haigazian University",
+    "aliases": [],
+    "kind": "university",
+    "country": "LB",
+    "website": "https://www.haigazian.edu.lb/"
+  },
+  {
+    "id": "org-islamic-university-of-lebanon",
+    "name": "Islamic University of Lebanon",
+    "aliases": [],
+    "kind": "university",
+    "country": "LB",
+    "website": "https://iul.edu.lb/"
+  },
+  {
+    "id": "org-universit-antonine",
+    "name": "Université Antonine",
+    "aliases": [],
+    "kind": "university",
+    "country": "LB",
+    "website": "https://ua.edu.lb/"
+  },
+  {
+    "id": "org-laser",
+    "name": "LASeR",
+    "aliases": [],
+    "kind": "ngo",
+    "country": "LB",
+    "website": "https://laser-lb.org/scholarship-programs/"
+  },
+  {
+    "id": "org-amideast-lebanon",
+    "name": "Amideast Lebanon",
+    "aliases": [],
+    "kind": "ngo",
+    "country": "LB",
+    "website": "https://www.amideast.org/lebanon/find-a-scholarship"
+  },
+  {
+    "id": "org-unhcr-lebanon",
+    "name": "UNHCR Lebanon",
+    "aliases": [],
+    "kind": "ngo",
+    "country": "LB",
+    "website": "https://help.unhcr.org/lebanon/en/welcome/education/scholarship-opportunities/"
+  },
+  {
+    "id": "org-sallaum-humanity-foundation",
+    "name": "Sallaum Humanity Foundation",
+    "aliases": [],
+    "kind": "foundation",
+    "country": "LB",
+    "website": "https://sallaumfoundation.org/get-support/"
+  },
+  {
+    "id": "org-auf",
+    "name": "AUF",
+    "aliases": [],
+    "kind": "ngo",
+    "country": null,
+    "website": "https://www.auf.org/"
+  },
+  {
+    "id": "org-unicef-lebanon",
+    "name": "UNICEF Lebanon",
+    "aliases": [],
+    "kind": "ngo",
+    "country": "LB",
+    "website": "https://www.unicef.org/lebanon/"
+  },
+  {
+    "id": "org-unesco-beirut",
+    "name": "UNESCO Beirut",
+    "aliases": [],
+    "kind": "ngo",
+    "country": "LB",
+    "website": "https://www.unesco.org/en/fieldoffice/beirut"
+  },
+  {
+    "id": "org-ministry-of-education-lebanon",
+    "name": "Ministry of Education Lebanon",
+    "aliases": [],
+    "kind": "government",
+    "country": "LB",
+    "website": "https://www.mehe.gov.lb/"
+  },
+  {
+    "id": "org-se-factory",
+    "name": "SE Factory",
+    "aliases": [],
+    "kind": "training_provider",
+    "country": "LB",
+    "website": "https://www.sefactory.io/"
+  },
+  {
+    "id": "org-berytech",
+    "name": "Berytech",
+    "aliases": [],
+    "kind": "training_provider",
+    "country": "LB",
+    "website": "https://berytech.org/"
+  },
+  {
+    "id": "org-erasmus",
+    "name": "Erasmus+",
+    "aliases": [],
+    "kind": "government",
+    "country": null,
+    "website": "https://erasmus-plus.ec.europa.eu/"
+  },
+  {
+    "id": "org-campus-france-lebanon",
+    "name": "Campus France Lebanon",
+    "aliases": [],
+    "kind": "government",
+    "country": "LB",
+    "website": "https://www.liban.campusfrance.org/"
+  },
+  {
+    "id": "org-coursera",
+    "name": "Coursera",
+    "aliases": [],
+    "kind": "platform",
+    "country": null,
+    "website": "https://www.coursera.org/"
+  },
+  {
+    "id": "org-edx",
+    "name": "edX",
+    "aliases": [],
+    "kind": "platform",
+    "country": null,
+    "website": "https://www.edx.org/"
+  },
+  {
+    "id": "org-udacity",
+    "name": "Udacity",
+    "aliases": [],
+    "kind": "platform",
+    "country": null,
+    "website": "https://www.udacity.com/"
+  },
+  {
+    "id": "org-freedevcertifications",
+    "name": "FreeDevCertifications",
+    "aliases": [],
+    "kind": "community",
+    "country": null,
+    "website": "https://github.com/munchy-bytes/FreeDevCertifications/"
+  },
+  {
+    "id": "org-microsoft-learn",
+    "name": "Microsoft Learn",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://learn.microsoft.com/en-us/credentials/certifications/student-discounts"
+  },
+  {
+    "id": "org-aws",
+    "name": "AWS",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://aws.amazon.com/certification/benefits/"
+  },
+  {
+    "id": "org-aws-builder-center",
+    "name": "AWS Builder Center",
+    "aliases": [],
+    "kind": "community",
+    "country": null,
+    "website": "https://builder.aws.com/content/3JYOdVPrLqxmcCNGHrKSRraejHL"
+  },
+  {
+    "id": "org-google-for-education",
+    "name": "Google for Education",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://edu.google.com/for-educators/certification-programs/"
+  },
+  {
+    "id": "org-google-cloud",
+    "name": "Google Cloud",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://cloud.google.com/learn/certification"
+  },
+  {
+    "id": "org-oracle-university",
+    "name": "Oracle University",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://education.oracle.com/"
+  },
+  {
+    "id": "org-salesforce",
+    "name": "Salesforce",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://help.salesforce.com/s/articleView?id=005467188&language=en_US&type=1"
+  },
+  {
+    "id": "org-cisco",
+    "name": "Cisco",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://www.cisco.com/site/us/en/learn/training-certifications/index.html"
+  },
+  {
+    "id": "org-linux-foundation",
+    "name": "Linux Foundation",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://training.linuxfoundation.org/"
+  },
+  {
+    "id": "org-mongodb",
+    "name": "MongoDB",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://learn.mongodb.com/"
+  },
+  {
+    "id": "org-ibm",
+    "name": "IBM",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://www.ibm.com/training/"
+  },
+  {
+    "id": "org-redis",
+    "name": "Redis",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://redis.io/learn"
+  },
+  {
+    "id": "org-neo4j",
+    "name": "Neo4j",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://graphacademy.neo4j.com/"
+  },
+  {
+    "id": "org-acm",
+    "name": "ACM",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://www.acm.org/"
+  },
+  {
+    "id": "org-elsevier",
+    "name": "Elsevier",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://researcheracademy.elsevier.com/"
+  },
+  {
+    "id": "org-certiprof",
+    "name": "CertiProf",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://open.certiprof.com/"
+  },
+  {
+    "id": "org-pmi",
+    "name": "PMI",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://www.pmi.org/certifications"
+  },
+  {
+    "id": "org-asq",
+    "name": "ASQ",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://asq.org/cert"
+  },
+  {
+    "id": "org-acca",
+    "name": "ACCA",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://www.accaglobal.com/"
+  },
+  {
+    "id": "org-cfa-institute",
+    "name": "CFA Institute",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://www.cfainstitute.org/"
+  },
+  {
+    "id": "org-shrm",
+    "name": "SHRM",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://www.shrm.org/credentials/certification"
+  },
+  {
+    "id": "org-hubspot-academy",
+    "name": "HubSpot Academy",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://academy.hubspot.com/"
+  },
+  {
+    "id": "org-google-skillshop",
+    "name": "Google Skillshop",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://skillshop.withgoogle.com/"
+  },
+  {
+    "id": "org-ascm",
+    "name": "ASCM",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://www.ascm.org/"
+  },
+  {
+    "id": "org-iassc-peoplecert",
+    "name": "IASSC PeopleCert",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://www.peoplecert.org/"
+  },
+  {
+    "id": "org-usgbc",
+    "name": "USGBC",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://www.usgbc.org/credentials"
+  },
+  {
+    "id": "org-autodesk",
+    "name": "Autodesk",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://www.autodesk.com/certification/"
+  },
+  {
+    "id": "org-american-heart-association",
+    "name": "American Heart Association",
+    "aliases": [],
+    "kind": "issuer",
+    "country": null,
+    "website": "https://cpr.heart.org/"
+  },
+  {
+    "id": "org-class-central",
+    "name": "Class Central",
+    "aliases": [],
+    "kind": "platform",
+    "country": null,
+    "website": "https://www.classcentral.com/report/free-certificates/"
+  },
+  {
+    "id": "org-euraxess",
+    "name": "EURAXESS",
+    "aliases": [],
+    "kind": "government",
+    "country": null,
+    "website": "https://euraxess.ec.europa.eu/jobs/search"
+  },
+  {
+    "id": "org-daad",
+    "name": "DAAD",
+    "aliases": [],
+    "kind": "government",
+    "country": null,
+    "website": "https://www.daad.de/en/studying-in-germany/phd-studies-research/finding-a-phd-position/"
+  },
+  {
+    "id": "org-university-of-basel",
+    "name": "University of Basel",
+    "aliases": [],
+    "kind": "university",
+    "country": null,
+    "website": "https://www.unibas.ch/en/Research/Individual-Funding/Doctoral-Candidates/PhD-Position.html"
+  },
+  {
+    "id": "org-findaphd",
+    "name": "FindAPhD",
+    "aliases": [],
+    "kind": "platform",
+    "country": null,
+    "website": "https://www.findaphd.com/"
+  },
+  {
+    "id": "org-academic-positions",
+    "name": "Academic Positions",
+    "aliases": [],
+    "kind": "platform",
+    "country": null,
+    "website": "https://academicpositions.com/"
+  },
+  {
+    "id": "org-jobs-ac-uk",
+    "name": "jobs.ac.uk",
+    "aliases": [],
+    "kind": "platform",
+    "country": null,
+    "website": "https://www.jobs.ac.uk/"
+  },
+  {
+    "id": "org-academictransfer",
+    "name": "AcademicTransfer",
+    "aliases": [],
+    "kind": "platform",
+    "country": null,
+    "website": "https://www.academictransfer.com/"
+  },
+  {
+    "id": "org-campus-france",
+    "name": "Campus France",
+    "aliases": [],
+    "kind": "government",
+    "country": null,
+    "website": "https://www.campusfrance.org/"
+  },
+  {
+    "id": "org-research-in-germany",
+    "name": "Research in Germany",
+    "aliases": [],
+    "kind": "government",
+    "country": null,
+    "website": "https://www.research-in-germany.org/"
+  },
+  {
+    "id": "org-eth-zurich",
+    "name": "ETH Zurich",
+    "aliases": [],
+    "kind": "university",
+    "country": null,
+    "website": "https://jobs.ethz.ch/"
+  },
+  {
+    "id": "org-ku-leuven",
+    "name": "KU Leuven",
+    "aliases": [],
+    "kind": "university",
+    "country": null,
+    "website": "https://www.kuleuven.be/personeel/jobsite/jobs/"
+  },
+  {
+    "id": "org-max-planck-society",
+    "name": "Max Planck Society",
+    "aliases": [],
+    "kind": "research_institution",
+    "country": null,
+    "website": "https://www.mpg.de/career"
+  },
+  {
+    "id": "org-university-of-oxford",
+    "name": "University of Oxford",
+    "aliases": [],
+    "kind": "university",
+    "country": null,
+    "website": "https://www.ox.ac.uk/admissions/graduate"
+  },
+  {
+    "id": "org-university-of-cambridge",
+    "name": "University of Cambridge",
+    "aliases": [],
+    "kind": "university",
+    "country": null,
+    "website": "https://www.postgraduate.study.cam.ac.uk/"
+  },
+  {
+    "id": "org-university-of-toronto",
+    "name": "University of Toronto",
+    "aliases": [],
+    "kind": "university",
+    "country": null,
+    "website": "https://www.sgs.utoronto.ca/"
+  },
+  {
+    "id": "org-university-of-british-columbia",
+    "name": "University of British Columbia",
+    "aliases": [],
+    "kind": "university",
+    "country": null,
+    "website": "https://www.grad.ubc.ca/"
+  },
+  {
+    "id": "org-nsf",
+    "name": "NSF",
+    "aliases": [],
+    "kind": "government",
+    "country": null,
+    "website": "https://www.nsf.gov/"
+  },
+  {
+    "id": "org-mit",
+    "name": "MIT",
+    "aliases": [],
+    "kind": "university",
+    "country": null,
+    "website": "https://oge.mit.edu/"
+  },
+  {
+    "id": "org-university-of-melbourne",
+    "name": "University of Melbourne",
+    "aliases": [],
+    "kind": "university",
+    "country": null,
+    "website": "https://scholarships.unimelb.edu.au/"
+  },
+  {
+    "id": "org-australian-national-university",
+    "name": "Australian National University",
+    "aliases": [],
+    "kind": "university",
+    "country": null,
+    "website": "https://www.anu.edu.au/study/scholarships"
+  },
+  {
+    "id": "org-national-university-of-singapore",
+    "name": "National University of Singapore",
+    "aliases": [],
+    "kind": "university",
+    "country": null,
+    "website": "https://nusgs.nus.edu.sg/"
+  },
+  {
+    "id": "org-nanyang-technological-university",
+    "name": "Nanyang Technological University",
+    "aliases": [],
+    "kind": "university",
+    "country": null,
+    "website": "https://www.ntu.edu.sg/education/graduate-programme"
+  },
+  {
+    "id": "org-study-in-japan",
+    "name": "Study in Japan",
+    "aliases": [],
+    "kind": "government",
+    "country": null,
+    "website": "https://www.studyinjapan.go.jp/en/"
+  },
+  {
+    "id": "org-hkpfs",
+    "name": "HKPFS",
+    "aliases": [],
+    "kind": "government",
+    "country": null,
+    "website": "https://cerg1.ugc.edu.hk/hkpfs/index.html"
+  },
+  {
+    "id": "org-kaust",
+    "name": "KAUST",
+    "aliases": [],
+    "kind": "university",
+    "country": null,
+    "website": "https://admissions.kaust.edu.sa/"
+  },
+  {
+    "id": "org-qatar-university",
+    "name": "Qatar University",
+    "aliases": [],
+    "kind": "university",
+    "country": null,
+    "website": "https://www.qu.edu.qa/"
+  },
+  {
+    "id": "org-aims",
+    "name": "AIMS",
+    "aliases": [],
+    "kind": "research_institution",
+    "country": null,
+    "website": "https://nexteinstein.org/"
+  },
+  {
+    "id": "org-university-of-cape-town",
+    "name": "University of Cape Town",
+    "aliases": [],
+    "kind": "university",
+    "country": null,
+    "website": "https://www.uct.ac.za/"
+  },
+  {
+    "id": "org-university-of-s-o-paulo",
+    "name": "University of São Paulo",
+    "aliases": [],
+    "kind": "university",
+    "country": null,
+    "website": "https://www5.usp.br/"
+  },
+  {
+    "id": "org-conicet",
+    "name": "CONICET",
+    "aliases": [],
+    "kind": "research_institution",
+    "country": null,
+    "website": "https://www.conicet.gov.ar/"
+  },
+  {
+    "id": "org-new-zealand-scholarships",
+    "name": "New Zealand Scholarships",
+    "aliases": [],
+    "kind": "government",
+    "country": null,
+    "website": "https://www.nzscholarships.govt.nz/"
+  }
+]

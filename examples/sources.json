@@ -1,0 +1,33 @@
+[
+  {
+    "id": "src-example",
+    "organization_id": "org-example",
+    "url": "https://example.org/",
+    "catalogs": [
+      "certification",
+      "writing",
+      "scholarship",
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "repository",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Synthetic fixture only."
+  }
+]

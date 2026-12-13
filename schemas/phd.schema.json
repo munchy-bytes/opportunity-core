@@ -1,0 +1,237 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/open-opportunities/v0.1/phd.schema.json",
+  "title": "Phd",
+  "type": "object",
+  "properties": {
+    "subtype": {
+      "enum": [
+        "position",
+        "scholarship",
+        "admission",
+        "cotutelle"
+      ]
+    },
+    "funding_type": {
+      "enum": [
+        "salaried",
+        "full_funding",
+        "funding_confirmed_coverage_unknown",
+        "partial",
+        "unfunded",
+        "unknown"
+      ]
+    },
+    "lab": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "supervisor": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "research_topic": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "stipend_or_salary": {
+      "type": "object",
+      "properties": {
+        "min": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "max": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "currency": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Z]{3}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unit": {
+          "enum": [
+            "article",
+            "word",
+            "hour",
+            "project",
+            "month",
+            "year",
+            "exam",
+            "total",
+            "unknown"
+          ]
+        },
+        "basis": {
+          "enum": [
+            "gross",
+            "net",
+            "not_applicable",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "min",
+        "max",
+        "currency",
+        "unit",
+        "basis"
+      ],
+      "additionalProperties": false
+    },
+    "tuition": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "tuition_currency": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "application_fee": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "application_fee_currency": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "duration_months": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "degree_requirements": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "external_reference": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "covered_costs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "subtype",
+    "funding_type",
+    "lab",
+    "supervisor",
+    "research_topic",
+    "stipend_or_salary",
+    "tuition",
+    "tuition_currency",
+    "application_fee",
+    "application_fee_currency",
+    "duration_months",
+    "degree_requirements",
+    "documents",
+    "external_reference",
+    "covered_costs"
+  ],
+  "additionalProperties": false
+}
