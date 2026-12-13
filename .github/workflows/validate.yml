@@ -32,3 +32,10 @@ jobs:
         run: python tools/test_source_manager.py
       - name: Writer source plan smoke test (offline)
         run: python tools/source_manager.py plan --catalog writing
+
+      - name: Candidate pipeline regression tests (offline)
+        run: python tools/test_candidate_pipeline.py
+      - name: Generate writer discovery queue (offline)
+        run: python tools/candidate_pipeline.py writer-leads --as-of 2026-12-14T00:00:00Z --output .local/writer-candidates.json
+      - name: Review gate smoke test (offline)
+        run: python tools/review_gate.py --bundle .local/writer-candidates.json --as-of 2026-12-14T12:00:00Z --output .local/writer-review.json

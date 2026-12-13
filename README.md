@@ -44,6 +44,10 @@ The starter validator checks structure, references, selected status/financial/ev
 
 The first source-manager implementation is documented in [the source management guide](docs/09-source-management-engine.md). Run `python tools/source_manager.py plan` for an offline readiness report, or `python tools/source_manager.py review-queue --catalog writing` for the writer pilot review backlog. Live collection is disabled globally and per source. The monitor stores private local telemetry separately; it never publishes opportunities.
 
+## Candidate intake and review readiness
+
+See [candidate pipeline documentation](docs/10-candidate-pipeline.md). The offline writer adapter converts registry leads into unverified candidates, and the independent review gate produces a fail-closed readiness report. No historical payment figures or open-status claims are imported, and no records are published. Live extraction and source approvals remain outstanding.
+
 ## Next decisions
 
 Ownership is Munchy Bytes. Review the umbrella name, license scope, review roles, private contact channel and budget; then approve a small source allowlist and pilot writer discovery with a human-reviewed PR. See [implementation roadmap](ROADMAP.md). Preserve attribution to upstream and consider upstream contributions. Keep existing FreeDevCertifications automation unchanged until a migration is approved. The existing repository MIT license is preserved; additional documentation/data licenses are still proposals. The CI workflow performs offline validation only. No new collection schedules are active.
