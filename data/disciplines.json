@@ -1,0 +1,90 @@
+[
+  {
+    "id": "computing",
+    "label": "Computing, AI & information technology"
+  },
+  {
+    "id": "engineering",
+    "label": "Engineering & manufacturing"
+  },
+  {
+    "id": "natural-sciences",
+    "label": "Natural & physical sciences"
+  },
+  {
+    "id": "math-statistics",
+    "label": "Mathematics & statistics"
+  },
+  {
+    "id": "health",
+    "label": "Medicine & health sciences"
+  },
+  {
+    "id": "life-sciences",
+    "label": "Biology & life sciences"
+  },
+  {
+    "id": "business",
+    "label": "Business & management"
+  },
+  {
+    "id": "finance",
+    "label": "Finance & accounting"
+  },
+  {
+    "id": "economics",
+    "label": "Economics"
+  },
+  {
+    "id": "law",
+    "label": "Law & public policy"
+  },
+  {
+    "id": "education",
+    "label": "Education & pedagogy"
+  },
+  {
+    "id": "humanities",
+    "label": "Humanities & languages"
+  },
+  {
+    "id": "social-sciences",
+    "label": "Social & behavioral sciences"
+  },
+  {
+    "id": "arts-design",
+    "label": "Arts, design & media"
+  },
+  {
+    "id": "agriculture",
+    "label": "Agriculture & food sciences"
+  },
+  {
+    "id": "environment",
+    "label": "Environment & sustainability"
+  },
+  {
+    "id": "logistics",
+    "label": "Supply chain & logistics"
+  },
+  {
+    "id": "marketing",
+    "label": "Marketing & communications"
+  },
+  {
+    "id": "quality",
+    "label": "Quality & process management"
+  },
+  {
+    "id": "hr",
+    "label": "Human resources"
+  },
+  {
+    "id": "interdisciplinary",
+    "label": "Interdisciplinary"
+  },
+  {
+    "id": "other",
+    "label": "Other"
+  }
+]

@@ -1,0 +1,3872 @@
+[
+  {
+    "id": "src-communitywriterprograms-upstream-1",
+    "organization_id": "org-communitywriterprograms-upstream",
+    "url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "repository",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "repository_checked",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Original list by Daniel Madalitso Phiri and contributors; MIT. README blob 11a8b3311443be99c1fc3bb310e09273cc025ec7; July 2026 audit. No rate/status imported."
+  },
+  {
+    "id": "src-airbyte-1",
+    "organization_id": "org-airbyte",
+    "url": "https://airbyte.com/community/write-for-the-community",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-amezmo-1",
+    "organization_id": "org-amezmo",
+    "url": "https://www.amezmo.com/write-for-amemzo",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-appsignal-1",
+    "organization_id": "org-appsignal",
+    "url": "https://blog.appsignal.com/write-for-us",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-bugfender-1",
+    "organization_id": "org-bugfender",
+    "url": "https://bugfender.com/blog/write-for-us/",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-civo-1",
+    "organization_id": "org-civo",
+    "url": "https://www.civo.com/write-for-us",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-code-tuts-1",
+    "organization_id": "org-code-tuts",
+    "url": "https://code.tutsplus.com/call-for-authors-write-for-tuts--cms-22034a",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-codiga-1",
+    "organization_id": "org-codiga",
+    "url": "https://www.codiga.io/write-for-us/",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-codingsight-1",
+    "organization_id": "org-codingsight",
+    "url": "https://codingsight.com",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-corellium-1",
+    "organization_id": "org-corellium",
+    "url": "https://www.corellium.com/contributor-program",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-draft-dev-1",
+    "organization_id": "org-draft-dev",
+    "url": "https://draft.dev/write",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-egghead-1",
+    "organization_id": "org-egghead",
+    "url": "https://egghead.io/write-for-egghead",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-every-developer-content-agency-1",
+    "organization_id": "org-every-developer-content-agency",
+    "url": "https://everydeveloper.com/join/",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-hygraph-1",
+    "organization_id": "org-hygraph",
+    "url": "https://hygraph.com/write-for-hygraph",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-in-plain-english-1",
+    "organization_id": "org-in-plain-english",
+    "url": "https://plainenglish.io/writing/how-to-write-for-in-plain-english",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-iod-content-agency-1",
+    "organization_id": "org-iod-content-agency",
+    "url": "https://iamondemand.com/iod-talent-network/",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-kestra-1",
+    "organization_id": "org-kestra",
+    "url": "https://kestra.io/write-for-us",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-loginradius-1",
+    "organization_id": "org-loginradius",
+    "url": "https://www.loginradius.com/blog/guest-blog",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-magic-1",
+    "organization_id": "org-magic",
+    "url": "https://form.typeform.com/to/Wgzsocor",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "application_form",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-magicpod-1",
+    "organization_id": "org-magicpod",
+    "url": "https://frost-act-be2.notion.site/MagicPod-Writers-Program-ea85c41d617943559a351f85c3add632",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "application_form",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-make-use-of-1",
+    "organization_id": "org-make-use-of",
+    "url": "https://www.makeuseof.com/contributor/",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-mcp-agent-1",
+    "organization_id": "org-mcp-agent",
+    "url": "https://forms.gle/MALE8ju94QWmYWVdA",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "application_form",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-mem0-1",
+    "organization_id": "org-mem0",
+    "url": "https://mem0ai.notion.site/2edf22c70c9080f7b366d6481e2a8869?pvs=105",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "application_form",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-mssqltips-1",
+    "organization_id": "org-mssqltips",
+    "url": "https://www.mssqltips.com/contribute/",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-nanonet-1",
+    "organization_id": "org-nanonet",
+    "url": "https://nanonets.com/blog/write-for-us/",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-neverinstall-1",
+    "organization_id": "org-neverinstall",
+    "url": "https://blog.neverinstall.com/neverinstall-technical-writer-program/",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-php-architect-1",
+    "organization_id": "org-php-architect",
+    "url": "https://www.phparch.com/editorial/write-for-us/",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-quicknode-1",
+    "organization_id": "org-quicknode",
+    "url": "https://quicknode.notion.site/quicknode/QuickNode-Authorship-Program-d808a87ee50b48c9a16ed19b13e09115",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "application_form",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-saturncloud-1",
+    "organization_id": "org-saturncloud",
+    "url": "https://saturncloud.io/write-for-us/",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-signoz-1",
+    "organization_id": "org-signoz",
+    "url": "https://signoz.io/technical-writer-program/",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-simple-talk-1",
+    "organization_id": "org-simple-talk",
+    "url": "https://www.red-gate.com/simple-talk/write-for-us/",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-sitepoint-1",
+    "organization_id": "org-sitepoint",
+    "url": "https://form.typeform.com/to/DMmYfn",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "application_form",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-smashing-magazine-1",
+    "organization_id": "org-smashing-magazine",
+    "url": "https://www.smashingmagazine.com/write-for-us/",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-software-engineering-daily-1",
+    "organization_id": "org-software-engineering-daily",
+    "url": "https://softwareengineeringdaily.com/write/",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-software-testing-help-1",
+    "organization_id": "org-software-testing-help",
+    "url": "https://www.softwaretestinghelp.com/become-an-author/",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-sqlshack-1",
+    "organization_id": "org-sqlshack",
+    "url": "https://www.sqlshack.com/about-us/",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-testsigma-1",
+    "organization_id": "org-testsigma",
+    "url": "https://testsigma.com/testsigma-writers-program",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-tutorialspoint-1",
+    "organization_id": "org-tutorialspoint",
+    "url": "https://www.tutorialspoint.com/about/tutorials_writing.htm",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-vultr-1",
+    "organization_id": "org-vultr",
+    "url": "https://docs.vultr.com/platform/vultr-creator-program",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-webwash-1",
+    "organization_id": "org-webwash",
+    "url": "https://www.webwash.net/write-for-us/",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-solace-1",
+    "organization_id": "org-solace",
+    "url": "https://solace.com/scholars/",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-stack-overflow-1",
+    "organization_id": "org-stack-overflow",
+    "url": "https://stackoverflow.blog/2020/01/27/blog-contributor-guidelines/?cb=1",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-testmu-ai-1",
+    "organization_id": "org-testmu-ai",
+    "url": "https://www.testmuai.com/lambdatest-write-for-us/",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-twilio-1",
+    "organization_id": "org-twilio",
+    "url": "https://www.twilio.com/en-us/voices",
+    "catalogs": [
+      "writing"
+    ],
+    "role": "discovery",
+    "kind": "program_page",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "upstream_listed",
+    "discovery_url": "https://github.com/malgamves/CommunityWriterPrograms/blob/master/README.md",
+    "proposed_method": "manual",
+    "cadence_days": 7,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Upstream lead only; confirm official ownership/route, cash pay and intake; paused programs included for monitoring, not active publication."
+  },
+  {
+    "id": "src-american-university-of-beirut-1",
+    "organization_id": "org-american-university-of-beirut",
+    "url": "https://www.aub.edu.lb/advancement/Pages/Current-Scholarships.aspx",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "search_indexed",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-american-university-of-beirut-2",
+    "organization_id": "org-american-university-of-beirut",
+    "url": "https://www.aub.edu.lb/Registrar/catalogue2026-27/ug/Pages/financialaid.aspx",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "search_indexed",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-lebanese-american-university-1",
+    "organization_id": "org-lebanese-american-university",
+    "url": "https://www.lau.edu.lb/apply/financial-aid/index.php",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "search_indexed",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-lebanese-american-university-2",
+    "organization_id": "org-lebanese-american-university",
+    "url": "https://www.lau.edu.lb/apply/deadlines.php",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "search_indexed",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-saint-joseph-university-1",
+    "organization_id": "org-saint-joseph-university",
+    "url": "https://www.usj.edu.lb/etudiants/bourse.php",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "search_indexed",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-saint-joseph-university-2",
+    "organization_id": "org-saint-joseph-university",
+    "url": "https://usj.edu.lb/fr/aide",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "search_indexed",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-lebanese-university-1",
+    "organization_id": "org-lebanese-university",
+    "url": "https://www.ul.edu.lb/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-beirut-arab-university-1",
+    "organization_id": "org-beirut-arab-university",
+    "url": "https://www.bau.edu.lb/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-usek-1",
+    "organization_id": "org-usek",
+    "url": "https://www.usek.edu.lb/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-notre-dame-university-louaize-1",
+    "organization_id": "org-notre-dame-university-louaize",
+    "url": "https://www.ndu.edu.lb/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-lebanese-international-university-1",
+    "organization_id": "org-lebanese-international-university",
+    "url": "https://liu.edu.lb/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-university-of-balamand-1",
+    "organization_id": "org-university-of-balamand",
+    "url": "https://www.balamand.edu.lb/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-american-university-of-science-and-technology-1",
+    "organization_id": "org-american-university-of-science-and-technology",
+    "url": "https://www.aust.edu.lb/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-haigazian-university-1",
+    "organization_id": "org-haigazian-university",
+    "url": "https://www.haigazian.edu.lb/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-islamic-university-of-lebanon-1",
+    "organization_id": "org-islamic-university-of-lebanon",
+    "url": "https://iul.edu.lb/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-universit-antonine-1",
+    "organization_id": "org-universit-antonine",
+    "url": "https://ua.edu.lb/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-laser-1",
+    "organization_id": "org-laser",
+    "url": "https://laser-lb.org/scholarship-programs/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "search_indexed",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-amideast-lebanon-1",
+    "organization_id": "org-amideast-lebanon",
+    "url": "https://www.amideast.org/lebanon/find-a-scholarship",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "search_indexed",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-unhcr-lebanon-1",
+    "organization_id": "org-unhcr-lebanon",
+    "url": "https://help.unhcr.org/lebanon/en/welcome/education/scholarship-opportunities/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "search_indexed",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-sallaum-humanity-foundation-1",
+    "organization_id": "org-sallaum-humanity-foundation",
+    "url": "https://sallaumfoundation.org/get-support/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "search_indexed",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-auf-1",
+    "organization_id": "org-auf",
+    "url": "https://www.auf.org/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-unicef-lebanon-1",
+    "organization_id": "org-unicef-lebanon",
+    "url": "https://www.unicef.org/lebanon/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-unesco-beirut-1",
+    "organization_id": "org-unesco-beirut",
+    "url": "https://www.unesco.org/en/fieldoffice/beirut",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-ministry-of-education-lebanon-1",
+    "organization_id": "org-ministry-of-education-lebanon",
+    "url": "https://www.mehe.gov.lb/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-se-factory-1",
+    "organization_id": "org-se-factory",
+    "url": "https://www.sefactory.io/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-berytech-1",
+    "organization_id": "org-berytech",
+    "url": "https://berytech.org/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-erasmus-1",
+    "organization_id": "org-erasmus",
+    "url": "https://erasmus-plus.ec.europa.eu/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-campus-france-lebanon-1",
+    "organization_id": "org-campus-france-lebanon",
+    "url": "https://www.liban.campusfrance.org/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-coursera-1",
+    "organization_id": "org-coursera",
+    "url": "https://www.coursera.org/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-edx-1",
+    "organization_id": "org-edx",
+    "url": "https://www.edx.org/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-udacity-1",
+    "organization_id": "org-udacity",
+    "url": "https://www.udacity.com/",
+    "catalogs": [
+      "scholarship"
+    ],
+    "role": "discovery",
+    "kind": "homepage",
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "scope": "Lebanon / applicants residing in Lebanon; confirm each call",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-freedevcertifications-1",
+    "organization_id": "org-freedevcertifications",
+    "url": "https://github.com/munchy-bytes/FreeDevCertifications/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "repository",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "repository_checked",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-microsoft-learn-1",
+    "organization_id": "org-microsoft-learn",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/student-discounts",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "campaign",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "search_indexed",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-aws-1",
+    "organization_id": "org-aws",
+    "url": "https://aws.amazon.com/certification/benefits/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "campaign",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "search_indexed",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-aws-builder-center-1",
+    "organization_id": "org-aws-builder-center",
+    "url": "https://builder.aws.com/content/3JYOdVPrLqxmcCNGHrKSRraejHL",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "campaign",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "search_indexed",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-google-for-education-1",
+    "organization_id": "org-google-for-education",
+    "url": "https://edu.google.com/for-educators/certification-programs/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-google-cloud-1",
+    "organization_id": "org-google-cloud",
+    "url": "https://cloud.google.com/learn/certification",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-oracle-university-1",
+    "organization_id": "org-oracle-university",
+    "url": "https://education.oracle.com/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-salesforce-1",
+    "organization_id": "org-salesforce",
+    "url": "https://help.salesforce.com/s/articleView?id=005467188&language=en_US&type=1",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "campaign",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "search_indexed",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-cisco-1",
+    "organization_id": "org-cisco",
+    "url": "https://www.cisco.com/site/us/en/learn/training-certifications/index.html",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-linux-foundation-1",
+    "organization_id": "org-linux-foundation",
+    "url": "https://training.linuxfoundation.org/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-mongodb-1",
+    "organization_id": "org-mongodb",
+    "url": "https://learn.mongodb.com/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-ibm-1",
+    "organization_id": "org-ibm",
+    "url": "https://www.ibm.com/training/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-redis-1",
+    "organization_id": "org-redis",
+    "url": "https://redis.io/learn",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-neo4j-1",
+    "organization_id": "org-neo4j",
+    "url": "https://graphacademy.neo4j.com/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-acm-1",
+    "organization_id": "org-acm",
+    "url": "https://www.acm.org/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-elsevier-1",
+    "organization_id": "org-elsevier",
+    "url": "https://researcheracademy.elsevier.com/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-certiprof-1",
+    "organization_id": "org-certiprof",
+    "url": "https://open.certiprof.com/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-pmi-1",
+    "organization_id": "org-pmi",
+    "url": "https://www.pmi.org/certifications",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-asq-1",
+    "organization_id": "org-asq",
+    "url": "https://asq.org/cert",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-acca-1",
+    "organization_id": "org-acca",
+    "url": "https://www.accaglobal.com/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-cfa-institute-1",
+    "organization_id": "org-cfa-institute",
+    "url": "https://www.cfainstitute.org/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-shrm-1",
+    "organization_id": "org-shrm",
+    "url": "https://www.shrm.org/credentials/certification",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-hubspot-academy-1",
+    "organization_id": "org-hubspot-academy",
+    "url": "https://academy.hubspot.com/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-google-skillshop-1",
+    "organization_id": "org-google-skillshop",
+    "url": "https://skillshop.withgoogle.com/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-ascm-1",
+    "organization_id": "org-ascm",
+    "url": "https://www.ascm.org/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-iassc-peoplecert-1",
+    "organization_id": "org-iassc-peoplecert",
+    "url": "https://www.peoplecert.org/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-usgbc-1",
+    "organization_id": "org-usgbc",
+    "url": "https://www.usgbc.org/credentials",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-autodesk-1",
+    "organization_id": "org-autodesk",
+    "url": "https://www.autodesk.com/certification/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-american-heart-association-1",
+    "organization_id": "org-american-heart-association",
+    "url": "https://cpr.heart.org/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-class-central-1",
+    "organization_id": "org-class-central",
+    "url": "https://www.classcentral.com/report/free-certificates/",
+    "catalogs": [
+      "certification"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global / eligibility varies",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-euraxess-1",
+    "organization_id": "org-euraxess",
+    "url": "https://euraxess.ec.europa.eu/jobs/search",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "job_board",
+    "languages": [
+      "en"
+    ],
+    "scope": "EU / international",
+    "url_status": "search_indexed",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-daad-1",
+    "organization_id": "org-daad",
+    "url": "https://www.daad.de/en/studying-in-germany/phd-studies-research/finding-a-phd-position/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Germany",
+    "url_status": "search_indexed",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-university-of-basel-1",
+    "organization_id": "org-university-of-basel",
+    "url": "https://www.unibas.ch/en/Research/Individual-Funding/Doctoral-Candidates/PhD-Position.html",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Switzerland",
+    "url_status": "search_indexed",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-findaphd-1",
+    "organization_id": "org-findaphd",
+    "url": "https://www.findaphd.com/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "job_board",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-academic-positions-1",
+    "organization_id": "org-academic-positions",
+    "url": "https://academicpositions.com/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "job_board",
+    "languages": [
+      "en"
+    ],
+    "scope": "Global",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-jobs-ac-uk-1",
+    "organization_id": "org-jobs-ac-uk",
+    "url": "https://www.jobs.ac.uk/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "job_board",
+    "languages": [
+      "en"
+    ],
+    "scope": "UK / international",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-academictransfer-1",
+    "organization_id": "org-academictransfer",
+    "url": "https://www.academictransfer.com/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "job_board",
+    "languages": [
+      "en"
+    ],
+    "scope": "Netherlands",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-campus-france-1",
+    "organization_id": "org-campus-france",
+    "url": "https://www.campusfrance.org/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "France",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-research-in-germany-1",
+    "organization_id": "org-research-in-germany",
+    "url": "https://www.research-in-germany.org/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Germany",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-eth-zurich-1",
+    "organization_id": "org-eth-zurich",
+    "url": "https://jobs.ethz.ch/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "job_board",
+    "languages": [
+      "en"
+    ],
+    "scope": "Switzerland",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-ku-leuven-1",
+    "organization_id": "org-ku-leuven",
+    "url": "https://www.kuleuven.be/personeel/jobsite/jobs/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Belgium",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-max-planck-society-1",
+    "organization_id": "org-max-planck-society",
+    "url": "https://www.mpg.de/career",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Germany",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-university-of-oxford-1",
+    "organization_id": "org-university-of-oxford",
+    "url": "https://www.ox.ac.uk/admissions/graduate",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "UK",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-university-of-cambridge-1",
+    "organization_id": "org-university-of-cambridge",
+    "url": "https://www.postgraduate.study.cam.ac.uk/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "UK",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-university-of-toronto-1",
+    "organization_id": "org-university-of-toronto",
+    "url": "https://www.sgs.utoronto.ca/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Canada",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-university-of-british-columbia-1",
+    "organization_id": "org-university-of-british-columbia",
+    "url": "https://www.grad.ubc.ca/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Canada",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-nsf-1",
+    "organization_id": "org-nsf",
+    "url": "https://www.nsf.gov/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "USA",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-mit-1",
+    "organization_id": "org-mit",
+    "url": "https://oge.mit.edu/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "USA",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-university-of-melbourne-1",
+    "organization_id": "org-university-of-melbourne",
+    "url": "https://scholarships.unimelb.edu.au/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Australia",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-australian-national-university-1",
+    "organization_id": "org-australian-national-university",
+    "url": "https://www.anu.edu.au/study/scholarships",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Australia",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-national-university-of-singapore-1",
+    "organization_id": "org-national-university-of-singapore",
+    "url": "https://nusgs.nus.edu.sg/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Singapore",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-nanyang-technological-university-1",
+    "organization_id": "org-nanyang-technological-university",
+    "url": "https://www.ntu.edu.sg/education/graduate-programme",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Singapore",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-study-in-japan-1",
+    "organization_id": "org-study-in-japan",
+    "url": "https://www.studyinjapan.go.jp/en/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Japan",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-hkpfs-1",
+    "organization_id": "org-hkpfs",
+    "url": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Hong Kong",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-kaust-1",
+    "organization_id": "org-kaust",
+    "url": "https://admissions.kaust.edu.sa/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Saudi Arabia",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-qatar-university-1",
+    "organization_id": "org-qatar-university",
+    "url": "https://www.qu.edu.qa/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Qatar",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-aims-1",
+    "organization_id": "org-aims",
+    "url": "https://nexteinstein.org/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Africa",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-university-of-cape-town-1",
+    "organization_id": "org-university-of-cape-town",
+    "url": "https://www.uct.ac.za/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "South Africa",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-university-of-s-o-paulo-1",
+    "organization_id": "org-university-of-s-o-paulo",
+    "url": "https://www5.usp.br/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Brazil",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-conicet-1",
+    "organization_id": "org-conicet",
+    "url": "https://www.conicet.gov.ar/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "Argentina",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  },
+  {
+    "id": "src-new-zealand-scholarships-1",
+    "organization_id": "org-new-zealand-scholarships",
+    "url": "https://www.nzscholarships.govt.nz/",
+    "catalogs": [
+      "phd"
+    ],
+    "role": "discovery",
+    "kind": "directory",
+    "languages": [
+      "en"
+    ],
+    "scope": "New Zealand",
+    "url_status": "candidate",
+    "discovery_url": null,
+    "proposed_method": "manual",
+    "cadence_days": 1,
+    "access_status": "unknown",
+    "reuse_status": "unknown",
+    "reviewed_at": null,
+    "reviewer": null,
+    "terms_url": null,
+    "enabled": false,
+    "last_check": null,
+    "last_success": null,
+    "fingerprint": null,
+    "notes": "Seed only; confirm endpoint, current claims, access and reuse before automation."
+  }
+]

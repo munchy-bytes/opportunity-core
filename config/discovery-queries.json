@@ -1,0 +1,23 @@
+{
+  "certification": [
+    "professional certification free exam voucher {discipline} {year}",
+    "official certification discount campaign {discipline} {year}",
+    "student educator certification voucher official {year}"
+  ],
+  "writing": [
+    "paid write for us {discipline} tutorials contributor program",
+    "technical writing paid contributor {year}",
+    "publisher paid educational content pitch guidelines"
+  ],
+  "scholarship": [
+    "Lebanon scholarship financial aid application {year}",
+    "منح دراسية لبنان التسجيل {year}",
+    "bourses formation Liban appel à candidatures {year}",
+    "Lebanon funded bootcamp scholarship online nanodegree {year}"
+  ],
+  "phd": [
+    "funded doctoral position {discipline} {country} {year}",
+    "PhD studentship {discipline} {country} apply",
+    "doctoral scholarship cotutelle {country} {year}"
+  ]
+}

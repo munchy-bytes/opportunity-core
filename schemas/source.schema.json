@@ -1,0 +1,214 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/open-opportunities/v0.1/source.schema.json",
+  "title": "Source",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]+$"
+    },
+    "organization_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]+$"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "catalogs": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "certification",
+          "writing",
+          "scholarship",
+          "phd"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "role": {
+      "enum": [
+        "primary",
+        "discovery"
+      ]
+    },
+    "kind": {
+      "enum": [
+        "program_page",
+        "directory",
+        "homepage",
+        "campaign",
+        "job_board",
+        "repository",
+        "application_form",
+        "newsletter",
+        "api",
+        "feed",
+        "other"
+      ]
+    },
+    "languages": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-zA-Z]{2,8}(-[a-zA-Z0-9]{1,8})*$"
+      },
+      "uniqueItems": true
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url_status": {
+      "enum": [
+        "search_indexed",
+        "upstream_listed",
+        "candidate",
+        "repository_checked"
+      ]
+    },
+    "discovery_url": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "proposed_method": {
+      "enum": [
+        "manual",
+        "html",
+        "api",
+        "rss",
+        "search"
+      ]
+    },
+    "cadence_days": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "access_status": {
+      "enum": [
+        "unknown",
+        "allowed",
+        "restricted",
+        "denied"
+      ]
+    },
+    "reuse_status": {
+      "enum": [
+        "unknown",
+        "link_only",
+        "metadata_allowed",
+        "denied"
+      ]
+    },
+    "reviewed_at": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "reviewer": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "terms_url": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "enabled": {
+      "type": "boolean"
+    },
+    "last_check": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "last_success": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "fingerprint": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "notes": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "organization_id",
+    "url",
+    "catalogs",
+    "role",
+    "kind",
+    "languages",
+    "scope",
+    "url_status",
+    "discovery_url",
+    "proposed_method",
+    "cadence_days",
+    "access_status",
+    "reuse_status",
+    "reviewed_at",
+    "reviewer",
+    "terms_url",
+    "enabled",
+    "last_check",
+    "last_success",
+    "fingerprint",
+    "notes"
+  ],
+  "additionalProperties": false
+}

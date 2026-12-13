@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/open-opportunities/v0.1/writing.schema.json",
+  "title": "Writing",
+  "type": "object",
+  "properties": {
+    "subtype": {
+      "enum": [
+        "article",
+        "tutorial",
+        "documentation",
+        "educational_content",
+        "contributor_program"
+      ]
+    },
+    "compensation_status": {
+      "enum": [
+        "confirmed_paid",
+        "unconfirmed",
+        "unpaid",
+        "noncash"
+      ]
+    },
+    "compensation": {
+      "type": "object",
+      "properties": {
+        "min": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "max": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "currency": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Z]{3}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unit": {
+          "enum": [
+            "article",
+            "word",
+            "hour",
+            "project",
+            "month",
+            "year",
+            "exam",
+            "total",
+            "unknown"
+          ]
+        },
+        "basis": {
+          "enum": [
+            "gross",
+            "net",
+            "not_applicable",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "min",
+        "max",
+        "currency",
+        "unit",
+        "basis"
+      ],
+      "additionalProperties": false
+    },
+    "payment_conditions": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "content_types": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "expertise": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "ai_policy": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "rights_policy": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "word_count": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "subtype",
+    "compensation_status",
+    "compensation",
+    "payment_conditions",
+    "content_types",
+    "expertise",
+    "ai_policy",
+    "rights_policy",
+    "word_count"
+  ],
+  "additionalProperties": false
+}

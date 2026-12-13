@@ -1,0 +1,317 @@
+[
+  {
+    "schema_version": "0.1.0",
+    "organization_id": "org-example",
+    "title": "Fictional certification",
+    "summary": "Fictional test fixture, not an opportunity.",
+    "translations": {},
+    "disciplines": [
+      "computing"
+    ],
+    "audience": [
+      "student"
+    ],
+    "eligibility": {
+      "geography": "unknown",
+      "countries": [],
+      "residency": null,
+      "education_levels": [],
+      "restrictions": null
+    },
+    "location": {
+      "countries": [],
+      "city": null,
+      "mode": "unknown"
+    },
+    "languages": [],
+    "application": {
+      "official_url": "https://example.org/",
+      "apply_url": null,
+      "instructions": null,
+      "opens_on": null,
+      "deadline": {
+        "kind": "unknown",
+        "date": null,
+        "timestamp": null,
+        "timezone": null
+      },
+      "starts_on": null
+    },
+    "lifecycle": "unknown",
+    "verification": {
+      "status": "unverified",
+      "last_attempt": null,
+      "last_verified": null,
+      "reviewer": null
+    },
+    "publication": {
+      "status": "candidate",
+      "reason": "Synthetic example",
+      "archived_on": null
+    },
+    "evidence": [],
+    "discovered_at": "2026-12-14T00:00:00Z",
+    "updated_at": "2026-12-14T00:00:00Z",
+    "id": "opp-example-certification",
+    "program_id": "prog-example-certification",
+    "type": "certification",
+    "details": {
+      "credential": "Example credential",
+      "exam_code": null,
+      "subtype": "exam",
+      "offer_class": "unknown",
+      "assessment_confirmed": null,
+      "original_price": null,
+      "final_price": null,
+      "mandatory_extra_cost": null,
+      "currency": null,
+      "discount_percent": null,
+      "voucher_code": null,
+      "claim_deadline": {
+        "kind": "unknown",
+        "date": null,
+        "timestamp": null,
+        "timezone": null
+      },
+      "redemption_deadline": {
+        "kind": "unknown",
+        "date": null,
+        "timestamp": null,
+        "timezone": null
+      },
+      "purchase_required": null,
+      "validity_months": null,
+      "renewal_terms": null,
+      "issuer_scope": null
+    }
+  },
+  {
+    "schema_version": "0.1.0",
+    "organization_id": "org-example",
+    "title": "Fictional writing",
+    "summary": "Fictional test fixture, not an opportunity.",
+    "translations": {},
+    "disciplines": [
+      "computing"
+    ],
+    "audience": [
+      "student"
+    ],
+    "eligibility": {
+      "geography": "unknown",
+      "countries": [],
+      "residency": null,
+      "education_levels": [],
+      "restrictions": null
+    },
+    "location": {
+      "countries": [],
+      "city": null,
+      "mode": "unknown"
+    },
+    "languages": [],
+    "application": {
+      "official_url": "https://example.org/",
+      "apply_url": null,
+      "instructions": null,
+      "opens_on": null,
+      "deadline": {
+        "kind": "unknown",
+        "date": null,
+        "timestamp": null,
+        "timezone": null
+      },
+      "starts_on": null
+    },
+    "lifecycle": "unknown",
+    "verification": {
+      "status": "unverified",
+      "last_attempt": null,
+      "last_verified": null,
+      "reviewer": null
+    },
+    "publication": {
+      "status": "candidate",
+      "reason": "Synthetic example",
+      "archived_on": null
+    },
+    "evidence": [],
+    "discovered_at": "2026-12-14T00:00:00Z",
+    "updated_at": "2026-12-14T00:00:00Z",
+    "id": "opp-example-writing",
+    "program_id": "prog-example-writing",
+    "type": "writing",
+    "details": {
+      "subtype": "article",
+      "compensation_status": "unconfirmed",
+      "compensation": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "unit": "unknown",
+        "basis": "unknown"
+      },
+      "payment_conditions": null,
+      "content_types": [],
+      "expertise": null,
+      "ai_policy": null,
+      "rights_policy": null,
+      "word_count": null
+    }
+  },
+  {
+    "schema_version": "0.1.0",
+    "organization_id": "org-example",
+    "title": "Fictional scholarship",
+    "summary": "Fictional test fixture, not an opportunity.",
+    "translations": {},
+    "disciplines": [
+      "computing"
+    ],
+    "audience": [
+      "student"
+    ],
+    "eligibility": {
+      "geography": "unknown",
+      "countries": [],
+      "residency": null,
+      "education_levels": [],
+      "restrictions": null
+    },
+    "location": {
+      "countries": [],
+      "city": null,
+      "mode": "unknown"
+    },
+    "languages": [],
+    "application": {
+      "official_url": "https://example.org/",
+      "apply_url": null,
+      "instructions": null,
+      "opens_on": null,
+      "deadline": {
+        "kind": "unknown",
+        "date": null,
+        "timestamp": null,
+        "timezone": null
+      },
+      "starts_on": null
+    },
+    "lifecycle": "unknown",
+    "verification": {
+      "status": "unverified",
+      "last_attempt": null,
+      "last_verified": null,
+      "reviewer": null
+    },
+    "publication": {
+      "status": "candidate",
+      "reason": "Synthetic example",
+      "archived_on": null
+    },
+    "evidence": [],
+    "discovered_at": "2026-12-14T00:00:00Z",
+    "updated_at": "2026-12-14T00:00:00Z",
+    "id": "opp-example-scholarship",
+    "program_id": "prog-example-scholarship",
+    "type": "scholarship",
+    "details": {
+      "subtype": "degree",
+      "lebanon_access": null,
+      "funding_type": "unknown",
+      "tuition_percent": null,
+      "stipend": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "unit": "unknown",
+        "basis": "unknown"
+      },
+      "covered_costs": [],
+      "remaining_costs": null,
+      "renewal_terms": null,
+      "selection_criteria": null,
+      "documents": []
+    }
+  },
+  {
+    "schema_version": "0.1.0",
+    "organization_id": "org-example",
+    "title": "Fictional phd",
+    "summary": "Fictional test fixture, not an opportunity.",
+    "translations": {},
+    "disciplines": [
+      "computing"
+    ],
+    "audience": [
+      "student"
+    ],
+    "eligibility": {
+      "geography": "unknown",
+      "countries": [],
+      "residency": null,
+      "education_levels": [],
+      "restrictions": null
+    },
+    "location": {
+      "countries": [],
+      "city": null,
+      "mode": "unknown"
+    },
+    "languages": [],
+    "application": {
+      "official_url": "https://example.org/",
+      "apply_url": null,
+      "instructions": null,
+      "opens_on": null,
+      "deadline": {
+        "kind": "unknown",
+        "date": null,
+        "timestamp": null,
+        "timezone": null
+      },
+      "starts_on": null
+    },
+    "lifecycle": "unknown",
+    "verification": {
+      "status": "unverified",
+      "last_attempt": null,
+      "last_verified": null,
+      "reviewer": null
+    },
+    "publication": {
+      "status": "candidate",
+      "reason": "Synthetic example",
+      "archived_on": null
+    },
+    "evidence": [],
+    "discovered_at": "2026-12-14T00:00:00Z",
+    "updated_at": "2026-12-14T00:00:00Z",
+    "id": "opp-example-phd",
+    "program_id": "prog-example-phd",
+    "type": "phd",
+    "details": {
+      "subtype": "position",
+      "funding_type": "unknown",
+      "lab": null,
+      "supervisor": null,
+      "research_topic": null,
+      "stipend_or_salary": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "unit": "unknown",
+        "basis": "unknown"
+      },
+      "tuition": null,
+      "tuition_currency": null,
+      "application_fee": null,
+      "application_fee_currency": null,
+      "duration_months": null,
+      "degree_requirements": null,
+      "documents": [],
+      "external_reference": null,
+      "covered_costs": []
+    }
+  }
+]

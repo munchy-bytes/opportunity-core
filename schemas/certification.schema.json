@@ -1,0 +1,284 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/open-opportunities/v0.1/certification.schema.json",
+  "title": "Certification",
+  "type": "object",
+  "properties": {
+    "credential": {
+      "type": "string",
+      "minLength": 1
+    },
+    "exam_code": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "subtype": {
+      "enum": [
+        "exam",
+        "professional_certificate",
+        "voucher"
+      ]
+    },
+    "offer_class": {
+      "enum": [
+        "free",
+        "discount",
+        "conditional",
+        "unknown"
+      ]
+    },
+    "assessment_confirmed": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "original_price": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "final_price": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "mandatory_extra_cost": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "currency": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "discount_percent": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "voucher_code": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "claim_deadline": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "fixed",
+            "rolling",
+            "not_announced",
+            "unknown"
+          ]
+        },
+        "date": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "timestamp": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "timezone": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "kind",
+        "date",
+        "timestamp",
+        "timezone"
+      ],
+      "additionalProperties": false
+    },
+    "redemption_deadline": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "fixed",
+            "rolling",
+            "not_announced",
+            "unknown"
+          ]
+        },
+        "date": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "timestamp": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "timezone": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "kind",
+        "date",
+        "timestamp",
+        "timezone"
+      ],
+      "additionalProperties": false
+    },
+    "purchase_required": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "validity_months": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "renewal_terms": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "issuer_scope": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "credential",
+    "exam_code",
+    "subtype",
+    "offer_class",
+    "assessment_confirmed",
+    "original_price",
+    "final_price",
+    "mandatory_extra_cost",
+    "currency",
+    "discount_percent",
+    "voucher_code",
+    "claim_deadline",
+    "redemption_deadline",
+    "purchase_required",
+    "validity_months",
+    "renewal_terms",
+    "issuer_scope"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "org-example",
+    "name": "Fictional example provider",
+    "aliases": [],
+    "kind": "other",
+    "country": null,
+    "website": "https://example.org/"
+  }
+]
