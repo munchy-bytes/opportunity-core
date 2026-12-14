@@ -3,7 +3,7 @@
 **Open Opportunities | Foundation v0.1.0 | 14 December 2026 | Proposed for approval**
 
 ## Mission and vision
-Make educational, academic and professional opportunities easier to discover, understand and access, regardless of financial circumstances. Build an open, evidence-based community resource, not an admissions service, credential issuer, recruitment agency or commercial marketplace. The working umbrella name is Open Opportunities; affiliation with Munchy Bytes is proposed, not a new company or an assertion of institutional endorsement.
+Make educational, academic and professional opportunities easier to discover, understand and access, regardless of financial circumstances. Build an open, evidence-based community resource, not an admissions service, credential issuer, recruitment agency or commercial marketplace. The working umbrella name is Open Opportunities; it is hosted under Munchy Bytes, an independent community initiative that also includes the Tech Blog and other open projects. This is not a new company or an assertion of institutional endorsement.
 
 ## Objectives
 - Consolidate scattered opportunities into searchable, multilingual, accessible catalogs; link applicants directly to official providers.

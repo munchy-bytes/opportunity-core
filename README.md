@@ -2,7 +2,7 @@
 
 **v0.1.0 · 14 December 2026 · Draft for maintainer approval**
 
-The shared foundation of the proposed Open Opportunities community initiative, hosted by [Munchy Bytes](https://github.com/munchy-bytes). This is a bootstrap implementation, not a deployed collector or a verified catalog. Project names and policies remain drafts. Existing projects remain unchanged.
+The shared foundation of the proposed Open Opportunities community initiative, hosted by [Munchy Bytes](https://munchy-bytes.github.io/), an independent community initiative for open knowledge, accessible learning and professional growth. This is a bootstrap implementation, not a deployed collector or a verified catalog. Project names and policies remain drafts. Existing projects remain unchanged.
 
 ## Read first
 
