@@ -1,4 +1,8 @@
-# Open Opportunities — foundation package
+# Open Opportunities — superseded proposal
+
+> **Community coordination has moved to the [Munchy Bytes community hub](https://github.com/munchy-bytes/munchy-bytes.github.io).** Please open [community issues](https://github.com/munchy-bytes/munchy-bytes.github.io/issues) there. This repository preserves the original proposal, schemas and research for reference. The active projects maintain their own data and policies.
+
+## Original foundation package
 
 **v0.1.0 · 14 December 2026 · Draft for maintainer approval**
 
